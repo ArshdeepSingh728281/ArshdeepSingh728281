@@ -19,8 +19,7 @@
 ---
 
 ### ⚡ **Realtime Code Collaboration Platform (not uploaded yet)**  
-*(Your upcoming banger project — add when repo is public)*  
-- VS-Code-like collaborative editor  
+- LeetCode with collaborative editor  
 - Mediasoup-based video/audio calls  
 - WebSockets for room orchestration  
 - Judge0 + Kafka queues for code execution at scale  
